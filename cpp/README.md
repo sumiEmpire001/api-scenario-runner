@@ -1,0 +1,2 @@
+# C++ contract assertion companion
+A dependency-free C++11 matcher for recorded response status, selected exact header pairs and selected exact field pairs. The Python CLI remains authoritative for JSON fixture loading, nested JSON-path extraction, malformed-input diagnostics and exit codes. This C++ layer accepts already extracted scalar strings; it does not perform HTTP requests, parse JSON, normalize header names or infer types. Header/field matching is exact and case-sensitive by design. Use only deterministic recorded fixtures; never send live requests from this core.
